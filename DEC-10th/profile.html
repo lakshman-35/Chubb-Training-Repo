@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Morgan | Software Architect</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #F8FAFC;
+            color: #334155;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #17202A;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #5EEAD4;
+        }
+
+        nav a {
+            color: #E2E8F0;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #5EEAD4;
+        }
+
+        section {
+            padding: 60px 10%;
+        }
+
+        .hero {
+            background-color: #E8F4F3;
+            text-align: center;
+            padding: 110px 10%;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            color: #17202A;
+            margin-bottom: 10px;
+        }
+
+        .hero h2 {
+            color: #0D9488;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: 0 auto 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #0D9488;
+            color: white;
+            padding: 12px 28px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #0F766E;
+        }
+
+        section h2 {
+            color: #17202A;
+            margin-bottom: 25px;
+            font-size: 28px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skills div {
+            background-color: #E0F2F1;
+            color: #115E59;
+            padding: 12px 22px;
+            border-radius: 5px;
+            border: 1px solid #B2DFDB;
+        }
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #E2E8F0;
+            border-left: 4px solid #0D9488;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+        }
+
+        .card h3 {
+            color: #17202A;
+            margin-bottom: 5px;
+        }
+
+        .card h4 {
+            color: #0D9488;
+            margin-bottom: 12px;
+        }
+
+        #contact {
+            background-color: #E8F4F3;
+        }
+
+        footer {
+            background-color: #17202A;
+            color: #CBD5E1;
+            text-align: center;
+            padding: 22px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            section {
+                padding: 40px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Alex Morgan</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Hi, I'm Alex Morgan</h1>
+        <h2>Senior Software Engineer & Architect</h2>
+
+        <p>
+            I design and develop scalable software applications
+            and lead engineering teams to build reliable solutions.
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a Senior Software Engineer with 12 years of experience
+            in software development, system architecture and cloud computing.
+            I specialize in designing scalable applications, developing
+            REST APIs and leading development teams.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+
+        <div class="skills">
+            <div>Java</div>
+            <div>Python</div>
+            <div>C#</div>
+            <div>JavaScript</div>
+            <div>React</div>
+            <div>Node.js</div>
+            <div>ASP.NET Core</div>
+            <div>Microservices</div>
+            <div>MySQL</div>
+            <div>PostgreSQL</div>
+            <div>MongoDB</div>
+            <div>AWS</div>
+            <div>Docker</div>
+            <div>Kubernetes</div>
+            <div>Git</div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>Work Experience</h2>
+
+        <div class="card">
+            <h3>Senior Software Engineer</h3>
+            <h4>Microsoft | 2021 - Present</h4>
+            <p>
+                Leading a team of developers and designing scalable
+                enterprise applications using microservices architecture.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Software Engineer</h3>
+            <h4>Infosys | 2017 - 2021</h4>
+            <p>
+                Developed web applications, REST APIs and database
+                solutions for enterprise clients.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Junior Developer</h3>
+            <h4>Tech Solutions | 2014 - 2017</h4>
+            <p>
+                Worked on frontend development, backend services
+                and application maintenance.
+            </p>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Major Projects</h2>
+
+        <div class="card">
+            <h3>Enterprise Banking System</h3>
+            <p>
+                Designed a secure banking platform supporting
+                customer accounts, transactions and payment processing.
+            </p>
+            <p><b>Technologies:</b> Java, Spring Boot, PostgreSQL, AWS</p>
+        </div>
+
+        <div class="card">
+            <h3>Healthcare Management Platform</h3>
+            <p>
+                Developed a platform for managing patient records,
+                appointments and hospital operations.
+            </p>
+            <p><b>Technologies:</b> React, Node.js, MongoDB</p>
+        </div>
+
+        <div class="card">
+            <h3>Enterprise E-Commerce Platform</h3>
+            <p>
+                Built a scalable e-commerce application with
+                product management, orders and payment integration.
+            </p>
+            <p><b>Technologies:</b> C#, ASP.NET Core, SQL Server</p>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+
+        <div class="card">
+            <h3>Master of Computer Science</h3>
+            <p>Stanford University | 2014</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: alex.morgan@example.com</p>
+        <p>LinkedIn: linkedin.com/in/alexmorgan</p>
+        <p>Location: California, USA</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Alex Morgan. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

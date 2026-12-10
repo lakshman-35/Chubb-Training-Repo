@@ -1,0 +1,12 @@
+let value = 100;
+console.log(typeof value);
+value = "Hello";
+console.log(typeof value);
+value = true;  
+console.log(typeof value);
+value = null;
+console.log(typeof value);
+value = undefined;
+console.log(typeof value);  
+value = 42.42;  
+console.log(typeof value);
