@@ -1,0 +1,99 @@
+
+<h2>Products Details</h2>
+
+<button (click)="toggleProducts()">
+    {{ showProducts ? 'Hide Products' : 'Show Products' }}
+</button>
+
+<button (click)="clearProducts()">Clear</button>
+
+@if (showProducts) {
+
+    <table border="1" cellpadding="10">
+
+        <thead>
+            <tr>
+                <th>S.No.</th>
+                <th>ID</th>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Stock</th>
+                <th>Category</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            @for (product of products; track product.id) {
+
+                <tr>
+                    <td>{{ $index + 1 }}</td>
+                    <td>{{ product.id }}</td>
+                    <td>{{ product.Product }}</td>
+                    <td>{{ product.Price }}</td>
+                    <td>{{ product.Stock }}</td>
+
+                    <td>
+                            @if (product.Stock >= 5) {
+                                In Stock
+                            } @else if (product.Stock > 1) {
+                                Low Stock
+                            } @else {
+                                Out of Stock
+                            }
+                    </td>
+
+                    <td>
+                        <button (click)="deleteProduct(product.id)">
+                            Delete
+                        </button>
+                    </td>
+                </tr>
+
+            } @empty {
+
+                <tr>
+                    <td colspan="7">No products available</td>
+                </tr>
+
+            }
+
+        </tbody>
+
+    </table>
+
+} @else {
+
+    <p>Product list is hidden.</p>
+
+}
+
+<hr>
+
+<h2>Product Information</h2>
+
+<button (click)="changeProduct('Electronics')">Electronics</button>
+<button (click)="changeProduct('Accesories')">Accesories</button>
+<button (click)="changeProduct('Furniture')">Furniture</button>
+
+
+@switch (selectedProduct) {
+
+    @case ('Electronics') {
+        <p>Electronics Product</p>
+    }
+
+    @case ('Accesories') {
+        <p>Accesories Product</p>
+    }
+
+    @case ('Furniture') {
+        <p>Furniture Product</p>
+    }
+
+    @default {
+        <p>Unknown Product</p>
+    }
+
+}
