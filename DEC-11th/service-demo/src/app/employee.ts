@@ -3,4 +3,8 @@ import { Injectable } from '@angular/core';
 @Injectable({
   providedIn: 'root',
 })
-export class Employee {}
+export class Employee {
+    getEmployees() {
+      return ['Rahul', 'Priya', 'David', 'Sneha'];
+    }
+}
