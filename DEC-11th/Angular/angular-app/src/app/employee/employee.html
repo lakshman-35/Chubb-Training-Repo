@@ -1,0 +1,29 @@
+<h1>employee works!</h1>
+
+<button [disabled]="isDisabled">Edit Button</button>
+<a [href]="website" target ="_blank">Angular Website</a>
+
+<button (click)="increaseSalary()">Increase</button>
+<br>
+<button (click)="decreaseSalary()">Decrease</button>
+<br>
+<button (click)="resetSalary()">Reset</button>
+<br>
+
+<h2>Edit Employee Details</h2>
+
+<label>EmployeeName : </label>
+<input type="text" [(ngModel)]="employeeName">
+<br>
+<label>Department : </label>
+<input type="text" [(ngModel)]="Department">
+<br>
+<label>Salary : </label>
+<input type="number" [(ngModel)]="salary">
+<br><br>
+
+
+<h2>Updated Employee Details</h2>
+<p>EmployeeName : {{employeeName}}</p>
+<p>Department : {{Department}}</p>
+<p>Salary : {{salary}}</p>
