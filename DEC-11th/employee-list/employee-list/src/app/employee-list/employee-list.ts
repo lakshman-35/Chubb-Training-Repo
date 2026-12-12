@@ -12,7 +12,7 @@ export class EmployeeList {
 
   selectedProduct='Electronics'
 
-
+   
   products = [
     { id: 101, Product: 'Laptop', Price : 55000, Stock : 10 },
     { id: 102, Product: 'SmartPhone', Price : 25000, Stock : 2 },
@@ -28,6 +28,7 @@ export class EmployeeList {
   changeProduct(product : string){
      this.selectedProduct=product;
   }
+
   deleteProduct(id: number) { 
     this.products = this.products.filter(e => e.id !== id);
   }
