@@ -1,0 +1,77 @@
+<h2>Employee Work Experience</h2>
+
+<form [formGroup]="orderForm"
+      (ngSubmit)="submitOrder()">
+
+    <label>Employee Name</label>
+
+    <input type="text" formControlName="customerName">
+
+    <label>Email</label>
+    <input type="email" formControlName="email">
+
+    
+
+    <div formArrayName="products">
+
+        @for (product of products.controls; track product) {
+
+            <fieldset [formGroupName]="$index">
+
+                <legend>Experience {{ $index + 1 }}</legend>
+
+                <label>Company Name:</label>
+                <input type="text" formControlName="name">
+
+                <br><br>
+
+                <label>Designation:</label>
+                <input type="text" formControlName="designation">
+
+                <label>PreviousSalary</label>
+                <input type="number" formControlName="price">
+
+                <br><br>
+
+                <label>Years of Experience:</label>
+                <input type="number" formControlName="quantity">
+
+                <br><br>
+
+                <button type="button"
+                        (click)="removeProduct($index)">
+                    Remove Experience
+                </button>
+
+            </fieldset>
+
+            <br>
+
+        } @empty {
+
+            <p>No experiences added.</p>
+
+        }
+
+    </div>
+
+    <button type="button" (click)="addProduct()">
+        + Add Experience
+    </button>
+
+    <p>Total Companies: {{ products.length }}</p>
+
+    <h3>Total Experience: {{ totalAmount }} years</h3>
+
+    <button type="submit"
+            [disabled]="orderForm.invalid || products.length === 0">
+        Submit Order
+    </button>
+
+</form>
+
+<hr>
+
+<h3>Live Form Data</h3>
+
+<pre>{{ orderForm.value | json }}</pre>

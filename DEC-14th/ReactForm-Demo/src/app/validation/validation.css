@@ -1,0 +1,12 @@
+.pass{
+    color : red;
+    font-weight: bold;
+    margin-top: 5px;
+    display: block;
+}
+.submit{
+    color : green;
+    font-weight: bold;
+    margin-top: 5px;
+    display: block;
+}

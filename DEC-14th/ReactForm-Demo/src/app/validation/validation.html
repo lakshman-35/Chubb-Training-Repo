@@ -1,0 +1,59 @@
+
+<h3>Account Registration</h3>
+
+<form [formGroup]="orderForm" (ngSubmit)="onSubmit()">
+
+    <label>Username</label>
+    <input type="text" formControlName="username">
+
+    @if(username?.touched && username?.hasError('required')) {
+        <p class="pass">Username is required</p>
+    }
+
+    @if(username?.touched && username?.hasError('pattern')) {
+        <p class="pass">Username should not contain spaces</p>
+    }
+
+    @if(username?.touched && username?.hasError('minlength')) {
+        <p class="pass">Username must contain at least 3 characters</p>
+    }
+
+    <br>
+
+    <label>Password</label>
+    <input type="password" formControlName="password">
+
+    @if(password?.touched && password?.hasError('required')) {
+        <p class="pass">Password is required</p>
+    }
+
+    @if(password?.touched && password?.hasError('minlength')) {
+        <p class="pass">Password must contain at least 6 characters</p>
+    }
+
+    <br>
+
+    <label>Confirm Password</label>
+    <input type="password" formControlName="confirmPassword">
+
+    @if(confirmPassword?.touched && confirmPassword?.hasError('required')) {
+        <p class="pass">Confirm password is required</p>
+    }
+
+    @if(confirmPassword?.value &&
+        confirmPassword?.touched &&
+        password?.value !== confirmPassword?.value) {
+        <p class="pass">Passwords do not match</p>
+    }
+
+    <br>
+
+    <button type="submit" [disabled]="orderForm.invalid">
+        Register
+    </button>
+
+    @if(isSubmit) {
+        <h1 class="submit">Form Submitted Successfully!</h1>
+    }
+
+</form>

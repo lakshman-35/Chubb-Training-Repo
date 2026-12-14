@@ -3,10 +3,14 @@ import { RouterOutlet } from '@angular/router';
 import {ReactiveEmployee} from './reactive-employee/reactive-employee';
 import {EmployeeSkills} from './employee-skills/employee-skills';
 import {Address} from './address/address';
+import { PurchaseOrder } from './purchase-order/purchase-order';
+import { WorkExperience } from './work-experience/work-experience';
+import {Validation} from './validation/validation';
+import { AccountRegistration } from './account-registration/account-registration';
 
 
 @Component({
-  imports: [RouterOutlet, ReactiveEmployee, EmployeeSkills, Address],
+  imports: [RouterOutlet, ReactiveEmployee, EmployeeSkills, Address, PurchaseOrder, WorkExperience, Validation, AccountRegistration],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
