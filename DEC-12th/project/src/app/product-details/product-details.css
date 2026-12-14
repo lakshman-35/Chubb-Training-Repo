@@ -1,0 +1,48 @@
+
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+h1 {
+  color: #232f3e;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.details-card {
+  width: 450px;
+  padding: 30px;
+  background-color: #f5f9f8;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.details-card img {
+  display: block;
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  margin: 0 auto 20px;
+}
+
+.details-card p {
+  font-size: 16px;
+  color: #333;
+  margin: 15px 0;
+}
+
+.details-card p strong {
+  color: #232f3e;
+}
+.add-to-cart{
+  background-color: yellow;
+  border:none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius:8px;
+
+}

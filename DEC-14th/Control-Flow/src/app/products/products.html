@@ -1,0 +1,35 @@
+<table border="1">
+    <thead>
+        <tr>
+            <th>Product Name</th>
+            <th>Stock</th>
+        </tr>
+    </thead>
+    <tbody>
+      @for(product of products; track product.id){
+        
+        @if(product.stock > 5){
+           <tr>
+            <td>{{product.name}}</td> 
+            <td>In Stock</td>
+            <td><button class="green">Purchase</button></td>
+          </tr>
+       }
+       @else if(product.stock > 0){
+           <tr>
+            <td>{{product.name}}</td>
+            <td>Low Stock</td>
+            <td><button class="yellow">Purchase</button></td>
+          </tr>
+       }
+       @else{
+           <tr>
+            <td>{{product.name}}</td>
+            <td>Out of Stock</td>
+            <td><button class="red">Purchase</button></td>
+          </tr>
+       }
+    }
+        
+    </tbody>
+</table>

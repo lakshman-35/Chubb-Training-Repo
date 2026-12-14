@@ -1,0 +1,14 @@
+.green {
+    background-color: green;
+    color: white;
+}
+.yellow {
+    background-color: yellow;
+    color: black;
+}
+.red {
+    background-color: red;
+    color: white;
+    pointer-events: none;
+    opacity: 0.6;
+}

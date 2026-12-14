@@ -1,0 +1,46 @@
+
+<button (click)="updateDayOne()">1</button>
+<button (click)="updateDayTwo()">2</button>
+<button (click)="updateDayThree()">3</button>
+<button (click)="updateDayFour()">4</button>
+<button (click)="updateDayFive()">5</button>
+<button (click)="updateDaySix()">6</button>
+<button (click)="updateDaySeven()">7</button>
+
+<p>Selected Day: {{days}}</p>
+
+@switch(days){
+    @case(1){
+      <p>Monday</p>
+    
+    }
+    @case(2){
+      <p>Tuesday</p>
+      
+    }
+    @case(3){
+      <p>Wednesday</p>
+      
+    }
+    @case(4){
+      <p>Thursday</p>
+      
+    }
+    
+    @case(5){
+      <p>Friday</p>
+      
+    }
+    @case(6){
+      <p>Saturday</p>
+      
+    }
+    @case(7){
+        <p>Sunday</p>
+    
+    }
+    @default{
+      <p>Invalid Day</p>
+    }
+      
+}

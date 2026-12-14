@@ -1,0 +1,16 @@
+<div class="details-card">
+  <h1>Product Details</h1>
+
+  @if (product; as p) {
+    <img [src]="p.thumbnail">
+
+    <p><strong>ID:</strong> {{ p.id }}</p>
+    <p><strong>Name:</strong> {{ p.title }}</p>
+    <p><strong>Description:</strong> {{ p.description }}</p>
+    <p><strong>Price:</strong> ${{ p.price }}</p>
+    <p><strong>Stock:</strong> {{ p.stock }}</p>
+    <p><strong>Rating:</strong> {{ p.rating }}</p>
+
+    <button class="add-to-cart" (click)="addToCart(p)">Add to Cart</button>
+  }
+</div>

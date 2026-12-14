@@ -1,0 +1,44 @@
+<table border="1">
+    <thead>
+        <tr>
+            <th>Marks</th>
+            <th>Grade</th>
+        </tr>
+    </thead>
+
+    <tbody>
+      @for(student of students; track student.name){
+          @if(student.marks >= 90){
+            <tr>
+               <td>90 and Above</td>
+               <td>A+</td>
+           </tr>
+          }
+          @else if(student.marks>=75){
+            <tr>
+               <td>75 - 89</td>
+               <td>A</td>
+           </tr>
+          }
+          @else if(student.marks>=60){
+            <tr>
+             <td>60-74</td>
+             <td>B</td>
+            </tr>
+          }
+          @else if(student.marks>=35){
+            <tr>
+              <td>35-59</td>
+              <td>C</td>
+            </tr>
+          }
+          @else{
+            <tr>
+               <td>Below 35</td>
+               <td>Fail</td>
+            </tr>
+          }
+          
+     }
+    </tbody>
+</table>
