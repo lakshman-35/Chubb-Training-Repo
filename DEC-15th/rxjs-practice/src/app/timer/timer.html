@@ -1,0 +1,19 @@
+
+<h2>Countdown Timer</h2>
+
+<label>Hours:</label>
+<input type="number" [(ngModel)]="hours" min="0">
+
+<label>Minutes:</label>
+<input type="number" [(ngModel)]="minutes" min="0" max="59">
+
+<label>Seconds:</label>
+<input type="number" [(ngModel)]="seconds" min="0" max="59">
+
+<h1>{{ displayTime }}</h1>
+
+<button (click)="startTimer()">Start</button>
+
+<button (click)="stopTimer()">Stop</button>
+
+<button (click)="resetTimer()">Reset</button>
