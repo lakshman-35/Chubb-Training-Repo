@@ -1,0 +1,22 @@
+<h1>Shopping Cart</h1>
+<p>Products in cart: {{ products }}</p>
+<button (click)="addProduct()">Add Product</button>
+<button (click) = "removeProduct()">Remove Product</button>
+
+
+
+<div>
+    <h3>Subscriber 1</h3>
+    <p class="su">{{subs1}}</p>
+    <button (click)="subscribeUser1()">Subscribe</button>
+    <button (click)="unsubscribeUser1()">Unsubscribe</button>
+</div>
+<div>
+    <h3>Subscriber 2</h3>
+    <p class="su">{{subs2}}</p>
+    <button (click)="subscribeUser2()">Subscribe</button>
+    <button (click)="unsubscribeUser2()">Unsubscribe</button>
+</div>
+
+
+

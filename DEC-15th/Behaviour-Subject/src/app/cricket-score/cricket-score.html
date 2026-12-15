@@ -1,0 +1,72 @@
+
+<div class="cricket-container">
+
+  <div class="score-card">
+
+    <h1>Live Cricket Score</h1>
+
+    <p class="score-label">TOTAL RUNS</p>
+
+    <h2 class="score">{{ score | async }}</h2>
+
+    <div class="run-buttons">
+      <button class="run-btn" (click)="addOneRun()">+1</button>
+      <button class="run-btn" (click)="addFourRuns()">+4</button>
+      <button class="run-btn" (click)="addSixRuns()">+6</button>
+      <button class="reset-btn" (click)="resetScore()">Reset</button>
+    </div>
+
+  </div>
+
+  <div class="subscribers-section">
+
+    <h2>Score Subscribers</h2>
+
+    <div class="subscriber-card">
+
+      <div class="subscriber-info">
+        
+        <div>
+          <h3>Subscriber 1</h3>
+          <p>Live score updates</p>
+        </div>
+      </div>
+      <p>{{subs1}}</p>
+
+      <div class="subscriber-buttons">
+        <button class="subscribe-btn" (click)="addUser1()">
+          Subscribe
+        </button>
+
+        <button class="unsubscribe-btn" (click)="unsubscribeUser1()">
+          Unsubscribe
+        </button>
+      </div>
+
+    </div>
+
+    <div class="subscriber-card">
+
+      <div class="subscriber-info">
+        
+        <div>
+          <h3>Subscriber 2</h3>
+          <p>Live score updates</p>
+        </div>
+      </div>
+      <p>{{subs2}}</p>
+      <div class="subscriber-buttons">
+        <button class="subscribe-btn" (click)="addUser2()">
+          Subscribe
+        </button>
+
+        <button class="unsubscribe-btn" (click)="unsubscribeUser2()">
+          Unsubscribe
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
