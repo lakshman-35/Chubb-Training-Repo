@@ -8,7 +8,7 @@ import { Subject, Subscription } from 'rxjs';
   styleUrl: './subsribe-unsubscibe.css',
   templateUrl: './subsribe-unsubscibe.html',
 })
-export class SubsribeUnsubscibe implements OnDestroy {
+export class SubscribeUnsubscribe implements OnDestroy {
   notifications = new Subject<string>();
 
   

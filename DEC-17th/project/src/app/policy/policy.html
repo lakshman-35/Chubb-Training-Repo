@@ -1,0 +1,13 @@
+<h2>Policies</h2>
+
+  @for (policy of policiesList; track policy.id) {
+    <div [routerLink]="['/policy', policy.id]" class="policy-card">
+      <p>Id: {{ policy.id }}</p>
+      <p>Name: {{ policy.name }}</p>
+      <p>Description: {{ policy.description }}</p>
+    </div>
+  }
+
+
+
+

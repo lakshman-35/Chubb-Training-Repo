@@ -11,7 +11,7 @@ export class SubjectDemo {
      startObservable() {
 
     let subject = new Subject<number>();
-
+    
     subject.subscribe(value => {
       console.log('Subscriber 1:', value);
     });
