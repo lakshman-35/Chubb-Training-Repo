@@ -1,0 +1,37 @@
+<h3>Support Tickets</h3>
+
+Priority:
+<select [(ngModel)]="priority">
+  <option>All</option>
+  <option>High</option>
+  <option>Medium</option>
+  <option>Low</option>
+</select>
+
+<br><br>
+
+<table border="1" cellpadding="5">
+  <tr>
+    <th>ID</th>
+    <th>Issue</th>
+    <th>Department</th>
+    <th>Priority</th>
+    <th>Status</th>
+    <th>Action</th>
+  </tr>
+
+  @for (ticket of tickets; track ticket.id) {
+    @if (priority === 'All' || ticket.priority === priority) {
+      <tr>
+        <td>{{ticket.id}}</td>
+        <td>{{ticket.issue}}</td>
+        <td>{{ticket.department}}</td>
+        <td>{{ticket.priority}}</td>
+        <td>{{ticket.status}}</td>
+        <td>
+           <a routerLink="/ticket-details/{{ticket.id}}">View Details</a>
+        </td>
+      </tr>
+    }
+  }
+</table>
